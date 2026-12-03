@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["SigmaOS Contributors"]
 description = "Shared library for SigmaOS desktop apps (widgets, theming, accessibility)"
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-framework"
 
 [lib]
