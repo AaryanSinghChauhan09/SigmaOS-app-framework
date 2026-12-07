@@ -1,8 +1,6 @@
 //! Integration tests — widget hierarchy.
 
-use sigmaos_app_framework::{
-    init_app_framework, Button, Label, Container, Widget,
-};
+use sigmaos_app_framework::{init_app_framework, Button, Container, Label, Widget};
 
 #[test]
 fn button_render_contains_label_text() {

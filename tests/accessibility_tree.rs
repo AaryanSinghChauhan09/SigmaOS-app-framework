@@ -1,6 +1,6 @@
 //! Integration tests — accessibility tree.
 
-use sigmaos_app_framework::{Button, Label, Container, Widget};
+use sigmaos_app_framework::{Button, Container, Label, Widget};
 
 #[test]
 fn button_accessibility_role_is_button() {

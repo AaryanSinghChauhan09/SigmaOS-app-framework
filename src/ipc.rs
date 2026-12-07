@@ -4,8 +4,8 @@
 //! uses zbus D-Bus; this module provides the API surface and a stub
 //! implementation for testing.
 
-use std::collections::VecDeque;
 use std::any::Any;
+use std::collections::VecDeque;
 
 /// An IPC message: a topic string plus a boxed payload.
 pub struct IpcMessage {
@@ -30,7 +30,10 @@ pub struct IpcChannel {
 
 impl IpcChannel {
     pub fn new(name: impl Into<String>) -> Self {
-        Self { name: name.into(), queue: VecDeque::new() }
+        Self {
+            name: name.into(),
+            queue: VecDeque::new(),
+        }
     }
 
     /// Send a message to the channel.
@@ -59,11 +62,15 @@ pub struct IpcBus {
 }
 
 impl IpcBus {
-    pub fn new() -> Self { Self::default() }
+    pub fn new() -> Self {
+        Self::default()
+    }
 
     pub fn create_channel(&mut self, name: impl Into<String>) -> &mut IpcChannel {
         let name = name.into();
-        self.channels.entry(name.clone()).or_insert_with(|| IpcChannel::new(name.clone()));
+        self.channels
+            .entry(name.clone())
+            .or_insert_with(|| IpcChannel::new(name.clone()));
         self.channels.get_mut(&name).unwrap()
     }
 

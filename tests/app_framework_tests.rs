@@ -1,11 +1,11 @@
 //! Comprehensive tests for SigmaOS-app-framework (≥ 15 tests).
 
 use sigmaos_app_framework::{
-    Button, Label, Container, Widget,
     init_app_framework,
-    widgets::{Dialog, Entry, ListBox},
-    layout::{LayoutBox, LayoutGrid, Orientation},
     ipc::{IpcBus, IpcChannel},
+    layout::{LayoutBox, LayoutGrid, Orientation},
+    widgets::{Dialog, Entry, ListBox},
+    Button, Container, Label, Widget,
 };
 
 // ── Widget tests ──────────────────────────────────────────────────────────────

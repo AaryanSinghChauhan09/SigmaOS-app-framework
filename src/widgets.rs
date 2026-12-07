@@ -32,7 +32,9 @@ impl Entry {
 }
 
 impl Widget for Entry {
-    fn id(&self) -> WidgetId { self.id }
+    fn id(&self) -> WidgetId {
+        self.id
+    }
 
     fn render(&self) -> String {
         if self.value.is_empty() {
@@ -61,7 +63,11 @@ pub struct ListBox {
 
 impl ListBox {
     pub fn new(id: WidgetId) -> Self {
-        Self { id, items: Vec::new(), selected_index: None }
+        Self {
+            id,
+            items: Vec::new(),
+            selected_index: None,
+        }
     }
 
     pub fn add_item(&mut self, item: impl Into<String>) {
@@ -80,10 +86,16 @@ impl ListBox {
 }
 
 impl Widget for ListBox {
-    fn id(&self) -> WidgetId { self.id }
+    fn id(&self) -> WidgetId {
+        self.id
+    }
 
     fn render(&self) -> String {
-        format!("[ListBox: {} items, selected={:?}]", self.items.len(), self.selected_index)
+        format!(
+            "[ListBox: {} items, selected={:?}]",
+            self.items.len(),
+            self.selected_index
+        )
     }
 
     fn accessibility_node(&self) -> AccessibilityNode {
@@ -104,15 +116,26 @@ pub struct Dialog {
 
 impl Dialog {
     pub fn new(id: WidgetId, title: impl Into<String>, message: impl Into<String>) -> Self {
-        Self { id, title: title.into(), message: message.into(), open: false }
+        Self {
+            id,
+            title: title.into(),
+            message: message.into(),
+            open: false,
+        }
     }
 
-    pub fn show(&mut self) { self.open = true; }
-    pub fn close(&mut self) { self.open = false; }
+    pub fn show(&mut self) {
+        self.open = true;
+    }
+    pub fn close(&mut self) {
+        self.open = false;
+    }
 }
 
 impl Widget for Dialog {
-    fn id(&self) -> WidgetId { self.id }
+    fn id(&self) -> WidgetId {
+        self.id
+    }
 
     fn render(&self) -> String {
         if self.open {

@@ -177,7 +177,10 @@ impl Container {
 
     /// Collect accessibility nodes from all direct children.
     pub fn child_accessibility_nodes(&self) -> Vec<AccessibilityNode> {
-        self.children.iter().map(|w| w.accessibility_node()).collect()
+        self.children
+            .iter()
+            .map(|w| w.accessibility_node())
+            .collect()
     }
 }
 

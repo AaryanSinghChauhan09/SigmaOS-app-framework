@@ -5,9 +5,16 @@ use crate::{AccessibilityNode, Widget, WidgetId};
 // ── Orientation ───────────────────────────────────────────────────────────────
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum Orientation { Horizontal, Vertical }
+pub enum Orientation {
+    Horizontal,
+    Vertical,
+}
 
-impl Default for Orientation { fn default() -> Self { Self::Vertical } }
+impl Default for Orientation {
+    fn default() -> Self {
+        Self::Vertical
+    }
+}
 
 // ── LayoutBox ─────────────────────────────────────────────────────────────────
 
@@ -31,21 +38,33 @@ impl std::fmt::Debug for LayoutBox {
 
 impl LayoutBox {
     pub fn new(id: WidgetId, orientation: Orientation) -> Self {
-        Self { id, orientation, spacing: 8, children: Vec::new() }
+        Self {
+            id,
+            orientation,
+            spacing: 8,
+            children: Vec::new(),
+        }
     }
 
     pub fn add(&mut self, child: Box<dyn Widget>) {
         self.children.push(child);
     }
 
-    pub fn child_count(&self) -> usize { self.children.len() }
+    pub fn child_count(&self) -> usize {
+        self.children.len()
+    }
 }
 
 impl Widget for LayoutBox {
-    fn id(&self) -> WidgetId { self.id }
+    fn id(&self) -> WidgetId {
+        self.id
+    }
 
     fn render(&self) -> String {
-        let dir = match self.orientation { Orientation::Horizontal => "H", Orientation::Vertical => "V" };
+        let dir = match self.orientation {
+            Orientation::Horizontal => "H",
+            Orientation::Vertical => "V",
+        };
         let kids: Vec<String> = self.children.iter().map(|c| c.render()).collect();
         format!("[Box({}): {}]", dir, kids.join(", "))
     }
@@ -78,18 +97,28 @@ impl std::fmt::Debug for LayoutGrid {
 
 impl LayoutGrid {
     pub fn new(id: WidgetId, columns: usize) -> Self {
-        Self { id, columns, row_spacing: 8, column_spacing: 8, cells: Vec::new() }
+        Self {
+            id,
+            columns,
+            row_spacing: 8,
+            column_spacing: 8,
+            cells: Vec::new(),
+        }
     }
 
     pub fn attach(&mut self, col: usize, row: usize, widget: Box<dyn Widget>) {
         self.cells.push((col, row, widget));
     }
 
-    pub fn cell_count(&self) -> usize { self.cells.len() }
+    pub fn cell_count(&self) -> usize {
+        self.cells.len()
+    }
 }
 
 impl Widget for LayoutGrid {
-    fn id(&self) -> WidgetId { self.id }
+    fn id(&self) -> WidgetId {
+        self.id
+    }
 
     fn render(&self) -> String {
         format!("[Grid({}cols, {} cells)]", self.columns, self.cells.len())
