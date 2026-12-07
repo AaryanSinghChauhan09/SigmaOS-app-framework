@@ -8,6 +8,7 @@
 
 pub mod ipc;
 pub mod layout;
+pub mod ui;
 pub mod widgets;
 
 use std::fmt;
@@ -34,6 +35,10 @@ pub trait Widget: fmt::Debug {
     fn render(&self) -> String;
     /// Returns the accessibility node associated with this widget.
     fn accessibility_node(&self) -> AccessibilityNode;
+    /// Direct child widgets, if any (empty for leaf widgets).
+    fn children(&self) -> Vec<&dyn Widget> {
+        Vec::new()
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -175,6 +180,11 @@ impl Container {
         self.children.len()
     }
 
+    /// Iterate direct children.
+    pub fn children_widgets(&self) -> impl Iterator<Item = &dyn Widget> {
+        self.children.iter().map(|w| w.as_ref())
+    }
+
     /// Collect accessibility nodes from all direct children.
     pub fn child_accessibility_nodes(&self) -> Vec<AccessibilityNode> {
         self.children
@@ -187,6 +197,10 @@ impl Container {
 impl Widget for Container {
     fn id(&self) -> WidgetId {
         self.id
+    }
+
+    fn children(&self) -> Vec<&dyn Widget> {
+        self.children.iter().map(|w| w.as_ref()).collect()
     }
 
     fn render(&self) -> String {

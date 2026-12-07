@@ -4,16 +4,11 @@ use crate::{AccessibilityNode, Widget, WidgetId};
 
 // ── Orientation ───────────────────────────────────────────────────────────────
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 pub enum Orientation {
     Horizontal,
+    #[default]
     Vertical,
-}
-
-impl Default for Orientation {
-    fn default() -> Self {
-        Self::Vertical
-    }
 }
 
 // ── LayoutBox ─────────────────────────────────────────────────────────────────
@@ -72,6 +67,10 @@ impl Widget for LayoutBox {
     fn accessibility_node(&self) -> AccessibilityNode {
         AccessibilityNode::new("group", "layout-box", false)
     }
+
+    fn children(&self) -> Vec<&dyn Widget> {
+        self.children.iter().map(|w| w.as_ref()).collect()
+    }
 }
 
 // ── LayoutGrid ────────────────────────────────────────────────────────────────
@@ -126,5 +125,9 @@ impl Widget for LayoutGrid {
 
     fn accessibility_node(&self) -> AccessibilityNode {
         AccessibilityNode::new("grid", "layout-grid", false)
+    }
+
+    fn children(&self) -> Vec<&dyn Widget> {
+        self.cells.iter().map(|(_, _, w)| w.as_ref()).collect()
     }
 }

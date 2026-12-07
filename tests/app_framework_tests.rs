@@ -5,7 +5,7 @@ use sigmaos_app_framework::{
     ipc::{IpcBus, IpcChannel},
     layout::{LayoutBox, LayoutGrid, Orientation},
     widgets::{Dialog, Entry, ListBox},
-    Button, Container, Label, Widget,
+    Button, Label, Widget,
 };
 
 // ── Widget tests ──────────────────────────────────────────────────────────────
@@ -95,8 +95,7 @@ fn test_layout_grid() {
 fn test_theme_apply_placeholder() {
     // Theme application: set CSS provider on display (GTK4 API).
     // Verified via AppContext — ensure it initializes without panic.
-    let ctx = init_app_framework();
-    drop(ctx); // must not panic
+    let _ctx = init_app_framework(); // must not panic
 }
 
 // ── Accessibility tests ───────────────────────────────────────────────────────
