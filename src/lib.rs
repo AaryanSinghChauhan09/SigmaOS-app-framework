@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS App Framework — shared library for desktop applications.
 //!
 //! Provides widgets, theming integration, and accessibility support.

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-app-framework — declarative UI tree tool.
 //!
 //! Commands:
