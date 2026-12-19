@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-framework-maintenance
-description: Maintain SigmaOS-app-framework (system): Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC
+description: "Maintain SigmaOS-app-framework (system): Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC"
 ---
 
 # SigmaOS-app-framework Maintenance & Parity Skill
