@@ -7,7 +7,7 @@ description = "Shared library for SigmaOS desktop applications providing widgets
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-app-framework"]
 depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
 
 [maturity]
