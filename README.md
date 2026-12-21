@@ -4,7 +4,7 @@
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 6 source file(s), ~1132 non-empty LOC
 - **Tests:** `tests/` present
-- **Provides:** `component`
+- **Provides:** `sigmaos-app-framework`
 - **Depends on:** `SigmaOS-theme-engine`, `SigmaOS-compositor`
 
 ## Next milestone
