@@ -4,7 +4,7 @@ Shared library for SigmaOS desktop applications providing widgets, layout primit
 
 ## Overview
 
-`SigmaOS-app-framework` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-app-framework` — Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
