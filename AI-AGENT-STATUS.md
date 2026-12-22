@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `sigmaos-app-framework`
+- **Provides:** sigmaos-app-framework
 - **Depends on:** SigmaOS-theme-engine, SigmaOS-compositor
 
 ## What's next
