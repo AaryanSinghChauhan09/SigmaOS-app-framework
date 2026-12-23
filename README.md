@@ -59,4 +59,4 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine) — SigmaOS Theme Engine — theme rendering and color synthesis
-- [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) — Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
+- [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) — Desktop session helper for SigmaOS — Hyprland session doctor, config validation, wallpaper/theme management, lock/idle, session info (compositor itself is SigmaOS-wayland-compositor)
