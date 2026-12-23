@@ -58,5 +58,5 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine) — declared dependency
-- [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) — declared dependency
+- [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine) — SigmaOS Theme Engine — theme rendering and color synthesis
+- [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) — Polyglot desktop environment, compositor, shell, panels, menus, and window-management glue
