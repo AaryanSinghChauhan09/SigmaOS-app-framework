@@ -26,7 +26,7 @@
 - **Reverse Dependents (0):** None
 - **Declared Dependencies (2, 0 unresolved):**
 - `SigmaOS-theme-engine` -> Resolved to sibling `SigmaOS-theme-engine` (Maturity: `Implemented`, LOC: 1471)
-- `SigmaOS-compositor` -> Resolved to sibling `SigmaOS-compositor` (Maturity: `Implemented`, LOC: 337)
+- `SigmaOS-desktop-environment` -> Resolved to sibling `SigmaOS-desktop-environment` (Maturity: `Implemented`, LOC: 337)
 
 ## 3. AI Agent Rules for Future Development
 

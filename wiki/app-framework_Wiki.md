@@ -5,7 +5,7 @@ Shared library for SigmaOS desktop applications providing widgets, layout primit
 ## Component contract
 
 - **Provides:** `sigmaos-app-framework`
-- **Depends on:** SigmaOS-theme-engine, SigmaOS-compositor
+- **Depends on:** SigmaOS-theme-engine, SigmaOS-desktop-environment
 - **Maturity:** Implemented
 - **Language:** rust
 

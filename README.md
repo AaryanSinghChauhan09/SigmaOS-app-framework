@@ -5,7 +5,7 @@
 - **Implementation:** Rust crate — 6 source file(s), ~1132 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-app-framework`
-- **Depends on:** `SigmaOS-theme-engine`, `SigmaOS-compositor`
+- **Depends on:** `SigmaOS-theme-engine`, `SigmaOS-desktop-environment`
 
 ## Next milestone
 
@@ -59,4 +59,4 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine) — declared dependency
-- [SigmaOS-compositor](https://github.com/AaryanSinghChauhan09/SigmaOS-compositor) — declared dependency
+- [SigmaOS-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment) — declared dependency

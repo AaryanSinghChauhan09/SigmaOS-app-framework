@@ -8,7 +8,7 @@ upstream = []
 
 [contract]
 provides = ["sigmaos-app-framework"]
-depends_on = ["SigmaOS-theme-engine", "SigmaOS-compositor"]
+depends_on = ["SigmaOS-theme-engine", "SigmaOS-desktop-environment"]
 
 [maturity]
 status = "Implemented"
