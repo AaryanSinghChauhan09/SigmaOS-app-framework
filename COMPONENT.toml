@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
