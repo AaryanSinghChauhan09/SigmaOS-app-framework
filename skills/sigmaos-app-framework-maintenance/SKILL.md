@@ -20,8 +20,8 @@ Use this skill whenever modifying `SigmaOS-app-framework` code, tests, manifests
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
-| **Depends on** | "SigmaOS-theme-engine", "SigmaOS-compositor" |
+| **Provides** | "sigmaos-app-framework" |
+| **Depends on** | "SigmaOS-theme-engine", "SigmaOS-desktop-environment" |
 
 ## 2. Current Status
 
